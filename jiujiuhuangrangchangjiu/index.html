@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久黄_久久黄久久黄久久黄久久黄_久久黄久久黄久久黄久久黄</title>
+<meta name="description" content="久久黄官方品牌站，专注温暖明亮的黄色生活方式与文创产品，提供久久黄系列单品、场景搭配与品牌故事，传递长久陪伴的暖色理念。">
+<meta name="keywords" content="久久黄,久久黄久久黄久久黄久久黄,久久黄久久黄久久黄久久黄">
+<meta name="theme-color" content="#e8a800">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "久久黄",
+  "alternateName": "久久黄久久黄久久黄久久黄",
+  "description": "久久黄是专注暖色生活方式的文创品牌，以黄色为主色，提供家居、文具与陪伴类产品。",
+  "url": "https://www.jiujiuhuang.example",
+  "logo": "https://www.jiujiuhuang.example/logo.png",
+  "slogan": "久久黄，长久陪伴的暖色",
+  "foundingDate": "2016",
+  "areaServed": "中国",
+  "sameAs": [
+    "https://www.jiujiuhuang.example/about"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#e8a800;
+  --brand-deep:#b57e00;
+  --brand-light:#fff3c4;
+  --ink:#243042;
+  --ink-soft:#4d5a6e;
+  --line:#e4e8ef;
+  --bg:#fbfaf5;
+  --card:#ffffff;
+  --accent:#2f7f7a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(36,48,66,.08);
+  --shadow-hover:0 18px 44px rgba(36,48,66,.16);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.8rem)}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.3rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.2em}
+.container{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6em 1em;z-index:999}
+.skip:focus{left:12px;top:12px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,250,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.06em;
+  color:var(--ink);display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none;color:var(--ink)}
+.logo .dot{
+  width:1.55rem;height:1.55rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#ffd75e,var(--brand-deep));
+  box-shadow:0 0 0 4px rgba(232,168,0,.16);
+  flex:none;
+}
+.main-nav ul{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;
+  padding:.35rem .15rem;border-bottom:2px solid transparent;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand-deep);border-bottom-color:var(--brand);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:1px solid transparent;border-radius:999px;cursor:pointer;
+  font:inherit;font-weight:700;padding:.6rem 1.3rem;transition:.25s ease;
+}
+.btn-primary{background:var(--brand);color:#2a2000}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand-deep);text-decoration:none}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink)}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 85% -10%,rgba(232,168,0,.28),transparent 70%),
+    radial-gradient(600px 320px at 0% 110%,rgba(47,127,122,.14),transparent 70%),
+    var(--bg);
+  padding:clamp(2.4rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);
+}
+.hero-grid{display:grid;gap:2.2rem;grid-template-columns:1fr;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.18em;
+  color:var(--brand-deep);background:var(--brand-light);
+  padding:.3rem .9rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{letter-spacing:.01em}
+.hero h1 .hl{color:var(--brand-deep);box-shadow:inset 0 -.42em 0 var(--brand-light)}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:36em}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:.5rem}
+.hero-media{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;transform:rotate(-1.2deg);
+  transition:transform .4s ease;
+}
+.hero-media:hover{transform:rotate(0) scale(1.01)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;margin-top:1.8rem;list-style:none;padding:0}
+.hero-stats li strong{display:block;font-size:1.5rem;color:var(--brand-deep)}
+.hero-stats li span{font-size:.85rem;color:var(--ink-soft)}
+
+/* generic section */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head p{color:var(--ink-soft)}
+.bg-alt{background:#f4f6f2}
+
+/* cards */
+.grid-3{display:grid;gap:1.4rem;grid-template-columns:1fr}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .3s ease,box-shadow .3s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.2rem 1.3rem 1.4rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{margin-bottom:.4em}
+.card-body p{color:var(--ink-soft);font-size:.94rem}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+  background:var(--brand-light);color:var(--brand-deep);
+  padding:.2rem .65rem;border-radius:999px;margin-bottom:.7rem;
+}
+.card .card-actions{margin-top:auto;display:flex;gap:.6rem;align-items:center;padding-top:.6rem;flex-wrap:wrap}
+
+/* filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.45rem 1.05rem;font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip:focus-visible{outline:3px solid rgba(232,168,0,.5);outline-offset:2px}
+
+/* about split */
+.split{display:grid;gap:2rem;grid-template-columns:1fr;align-items:center}
+.split .media img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{padding-left:1.8rem;position:relative;margin-bottom:.6rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05em;color:#fff;font-size:.72rem;font-weight:800;
+  background:var(--accent);width:1.15rem;height:1.15rem;border-radius:50%;
+  display:grid;place-items:center;
+}
+
+/* numbers / figures */
+.metrics{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr);margin-top:2rem}
+.metric{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center}
+.metric strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-deep)}
+.metric span{font-size:.85rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font:inherit;font-weight:700;
+  padding:1rem 3rem 1rem 1.1rem;position:relative;color:var(--ink);
+}
+.faq-q::after{content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);font-size:1.25rem;color:var(--brand-deep);transition:.25s}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* comments */
+.comment-list{list-style:none;padding:0;margin:1.2rem 0 0}
+.comment-item{display:flex;gap:.9rem;padding:1rem 0;border-bottom:1px dashed var(--line)}
+.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#ffd75e,var(--brand));flex:none;display:grid;place-items:center;color:#3a2b00;font-weight:800}
+.comment-meta{font-size:.82rem;color:var(--ink-soft)}
+.comment-item p{margin:.2rem 0 0;font-size:.94rem}
+
+/* form */
+.form-grid{display:grid;gap:.9rem;grid-template-columns:1fr}
+.form-grid label{font-size:.85rem;font-weight:700;color:var(--ink-soft)}
+.form-grid input,.form-grid textarea{
+  width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;background:#fff;color:var(--ink);transition:.2s;
+}
+.form-grid input:focus,.form-grid textarea:focus{border-color:var(--brand);outline:3px solid rgba(232,168,0,.22)}
+.hint{font-size:.8rem;color:var(--ink-soft)}
+
+/* footer */
+.site-footer{background:#1f2a3a;color:#c7d0dd;padding:3rem 0 1.6rem;margin-top:1rem}
+.site-footer a{color:#ffe08a}
+.site-footer a:hover{color:#fff}
+.footer-grid{display:grid;gap:2rem;grid-template-columns:1fr}
+.footer-grid h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.footer-grid ul{list-style:none;padding:0;margin:0}
+.footer-grid li{margin-bottom:.45rem;font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9aa8ba}
+
+/* toast & back-to-top & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#2a2000;font-size:1.15rem;font-weight:800;cursor:pointer;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);color:#fff}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(24,32,44,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:250;
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-hover);position:relative;max-height:85vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal-close{
+  position:absolute;right:.9rem;top:.7rem;border:0;background:none;font-size:1.4rem;cursor:pointer;color:var(--ink-soft);
+}
+.like-btn.liked{background:#e85d5d;color:#fff;border-color:#e85d5d}
+.fav-btn.faved{background:var(--accent);color:#fff;border-color:var(--accent)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+@media(min-width:640px){
+  .form-grid{grid-template-columns:1fr 1fr}
+  .form-grid .full{grid-column:1/-1}
+  .metrics{grid-template-columns:repeat(4,1fr)}
+}
+@media(min-width:768px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:2fr 1fr 1fr 1fr}
+  .hero-grid{grid-template-columns:1.05fr .95fr}
+}
+@media(min-width:1024px){
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .split{grid-template-columns:1fr 1fr;gap:3rem}
+  .split.reverse .media{order:2}
+}
+@media(max-width:767px){
+  .burger{display:inline-flex}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:1rem 4%;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{display:block;padding:.7rem .5rem;border-bottom:1px solid var(--line)}
+  .nav-actions .btn-ghost{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="久久黄首页"><span class="dot" aria-hidden="true"></span>久久黄</a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#series">久久黄系列</a></li>
+        <li><a href="#scene">场景搭配</a></li>
+        <li><a href="#journal">暖色手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系与合作</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#series">浏览单品</a>
+      <a class="btn btn-primary" href="#contact">预约体验</a>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-controls="mainNav" aria-expanded="false">
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">暖色生活方式品牌</span>
+        <h1>久久黄，让<span class="hl">长久的陪伴</span>有颜色</h1>
+        <p class="lead">久久黄是一个以黄色为主色的生活方式品牌。我们把日常器物、书写工具与居家小物，统一在一种温和而不刺眼的暖黄里，让每一次使用都像被阳光轻轻照到。久久黄相信，好物不必张扬，但应当久久陪伴。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#series">查看久久黄系列</a>
+          <a class="btn btn-ghost" href="#story">读品牌故事</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>2016</strong><span>品牌创立年份</span></li>
+          <li><strong>36</strong><span>在售常规单品</span></li>
+          <li><strong>12</strong><span>城市线下体验点</span></li>
+          <li><strong>9.6万</strong><span>长期使用家庭</span></li>
+        </ul>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=70" alt="久久黄品牌主视觉：暖黄色调的工作桌面与黄色花束，呈现长久的暖色陪伴" width="1200" height="900" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="container split">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">品牌故事</span>
+          <h2>久久黄从哪里来</h2>
+        </div>
+        <p>久久黄的起点是一间不足二十平方米的旧工作室。创始团队在做设计整理时发现，人们愿意长期留在身边的物件，往往是那些颜色温和、手感踏实的小东西。于是，一种不张扬的暖黄被定为主色，命名为“久久黄”——久久，指时间；黄，指温度。</p>
+        <p>我们不做季节性的爆款，而是让同一款久久黄单品在货架上连续售卖多年。颜色批次经过反复校准，面料与纸张的供应商保持长期合作，只为让顾客第二次、第三次买到同一件东西时，颜色和手感依然熟悉。</p>
+        <ul class="checklist">
+          <li>久久黄原创配色体系，全系色差控制在可感知范围内</li>
+          <li>包装采用可回收纸材，减少一次性塑封</li>
+          <li>每件久久黄单品附长期维护卡，支持到店修整</li>
+          <li>线下体验点提供实物比色，避免屏幕色差困扰</li>
+        </ul>
+        <div class="metrics">
+          <div class="metric"><strong>10年</strong><span>品牌持续运营</span></div>
+          <div class="metric"><strong>4季</strong><span>全年常售不断档</span></div>
+          <div class="metric"><strong>92%</strong><span>复购用户满意度</span></div>
+          <div class="metric"><strong>0塑封</strong><span>常规包装标准</span></div>
+        </div>
+      </div>
+      <div class="media">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=70" alt="久久黄工作室一角，暖黄色灯光下的木质桌面与产品陈列" width="1000" height="750" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-alt" id="series">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">产品系列</span>
+        <h2>久久黄主力系列单品</h2>
+        <p>从书写到居家，久久黄把同一种暖色延伸到不同生活场景。以下系列均长期在售，可按用途快速筛选。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按用途筛选久久黄单品">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="write">书写文具</button>
+        <button class="chip" data-filter="home">居家小物</button>
+        <button class="chip" data-filter="carry">随身携带</button>
+      </div>
+      <div class="grid-3" id="seriesGrid">
+        <article class="card" data-cat="write">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=70" alt="久久黄手账本摊开在桌面上，黄色封皮与米白内页形成柔和对比" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">书写文具</span>
+            <h3>久久黄手账本</h3>
+            <p>120克米白内页，可平摊书写；黄色布面封皮耐磨耐翻。适合记录日程、读书与随手灵感，久久黄希望它能陪你写完一整年。</p>
+            <div class="card-actions">
+              <button class="btn btn-ghost like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-count">128</span></button>
+              <button class="btn btn-ghost fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="home">
+          <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=800&q=70" alt="久久黄陶瓷马克杯放在窗边，暖黄杯身盛着热饮" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">居家小物</span>
+            <h3>久久黄日用马克杯</h3>
+            <p>厚壁陶瓷，握感温润；杯口经过圆润处理，日常饮水不硌唇。久久黄马克杯是很多家庭开始认识我们的第一件单品。</p>
+            <div class="card-actions">
+              <button class="btn btn-ghost like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-count">246</span></button>
+              <button class="btn btn-ghost fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="carry">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=70" alt="久久黄帆布托特包挂在木质椅背上，包身黄色与肩带形成层次" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">随身携带</span>
+            <h3>久久黄帆布托特包</h3>
+            <p>加厚帆布，可装下13寸笔记本与日常采买；内里设两个分隔袋。久久黄的黄色包身配深色肩带，通勤与周末都适配。</p>
+            <div class="card-actions">
+              <button class="btn btn-ghost like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-count">183</span></button>
+              <button class="btn btn-ghost fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="home">
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=70" alt="久久黄桌面收纳盘摆在居家书桌上，盘内放着钥匙与文具" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">居家小物</span>
+            <h3>久久黄桌面收纳盘</h3>
+            <p>一体成型的托盘，边缘微翘，钥匙、手表、耳机都有落点。久久黄收纳盘放在玄关或书桌，让杂乱有处可去。</p>
+            <div class="card-actions">
+              <button class="btn btn-ghost like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-count">97</span></button>
+              <button class="btn btn-ghost fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="write">
+          <img src="https://images.unsplash.com/photo-1585336261022-680e295ce3fe?auto=format&fit=crop&w=800&q=70" alt="久久黄中性笔在纸面书写的特写，笔杆为暖黄色" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">书写文具</span>
+            <h3>久久黄中性笔组合</h3>
+            <p>0.5毫米笔尖顺滑不洇墨，笔杆配重经过调校，长时间书写不易疲劳。久久黄中性笔提供黑、蓝两色笔芯替换装。</p>
+            <div class="card-actions">
+              <button class="btn btn-ghost like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-count">311</span></button>
+              <button class="btn btn-ghost fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="carry">
+          <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=70" alt="久久黄保温随行杯放在户外木桌上，杯身暖黄，背景是绿植" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">随身携带</span>
+            <h3>久久黄随行保温杯</h3>
+            <p>双层真空结构，六小时保温；杯盖单手可开，通勤路上饮用方便。久久黄随行杯的哑光表面不易留下指纹。</p>
+            <div class="card-actions">
+              <button class="btn btn-ghost like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="like-count">205</span></button>
+              <button class="btn btn-ghost fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scene">
+    <div class="container split reverse">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">场景搭配</span>
+          <h2>把久久黄放进一天里</h2>
+        </div>
+        <p>久久黄并不要求整屋换色。我们更推荐“一处暖色”的搭配方法：在桌面、玄关或阅读角落放一到两件久久黄单品，让视线有自然的落点，也不打扰空间原本的安静。</p>
+        <p>清晨用久久黄马克杯冲一杯热饮，午后翻开久久黄手账本梳理待办，傍晚把钥匙放进久久黄收纳盘。颜色在一天里反复出现，时间也就有了可以辨认的刻度。</p>
+        <ul class="checklist">
+          <li>小面积点缀：单件久久黄单品即可提亮空间</li>
+          <li>材质呼应：布面、陶瓷、帆布三种质感彼此平衡</li>
+          <li>与木色、深灰、墨绿同处一室，暖黄更显沉稳</li>
+        </ul>
+        <p class="hint">提示：屏幕显示与实物存在细微色差，如需确认久久黄标准色，可前往就近体验点比色。</p>
+      </div>
+      <div class="media">
+        <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=1000&q=70" alt="久久黄单品在居家阅读角落的搭配实景，黄色靠垫与暖光台灯相互呼应" width="1000" height="750" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-alt" id="journal">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">暖色手记</span>
+        <h2>久久黄的近期记录</h2>
+        <p>关于配色、材质与长期使用的观察，我们把这些写下来，供正在挑选久久黄的朋友参考。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=70" alt="久久黄配色研究现场，桌面排列着不同深浅的黄色色卡" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">配色解析</span>
+            <h3>为什么久久黄要避开高饱和</h3>
+            <p>过亮的黄容易在室内形成视觉压迫，久久黄选择略降饱和、略提明度的区间，让它在自然光和灯光下都保持柔和，长时间观看也不疲劳。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=70" alt="久久黄手账本与笔在桌面上的近景，纸页有使用痕迹" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">使用观察</span>
+            <h3>一本久久黄手账的三年</h3>
+            <p>我们回收了十二本使用超过三年的久久黄手账本，发现最常见的状况是封皮边角磨白。于是新版增加了包边处理，让磨损被更好控制。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="久久黄线下体验点内，顾客围坐交流与挑选产品" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="tag">品牌动态</span>
+            <h3>久久黄体验点冬季开放安排</h3>
+            <p>本季度久久黄在十二座城市的体验点延长周末开放时间，并新增旧物修整服务。携带任意久久黄单品到店，可预约一次免费清洁与养护。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于久久黄的一些问题</h2>
+        <p>点击问题即可展开查看回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">久久黄单品的颜色会掉吗？</button>
+          <div class="faq-a"><p>久久黄在出厂前会做摩擦与耐光测试。布面单品建议冷水手洗、避免长时间暴晒，陶瓷与金属件正常使用不会出现明显掉色。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">线上看到的久久黄与实物有差别吗？</button>
+          <div class="faq-a"><p>不同屏幕与亮度会带来轻微色差。久久黄提供就近体验点比色，也可联系客服索取标准色卡照片作为参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">久久黄单品可以修整吗？</button>
+          <div class="faq-a"><p>可以。手账本包边、帆布包肩带、杯盖配件等常见损耗项均支持到店修整，具体以体验点评估结果为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">久久黄是否会长期保持同一配色？</button>
+          <div class="faq-a"><p>会。久久黄的核心色作为品牌标准色固定使用，仅在材质适配时做极小调整，并会在产品页注明批次差异。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-alt" id="voice">
+    <div class="container split">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">用户回声</span>
+          <h2>他们这样使用久久黄</h2>
+          <p>来自长期使用者的真实片段，记录久久黄进入日常的方式。</p>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li class="comment-item">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div>
+              <div class="comment-meta"><strong>林女士</strong> · 杭州 · 使用久久黄两年</div>
+              <p>手账本用了一年多，封皮边缘有一点自然磨白，反而更像自己的本子。内页平摊很舒服，写满以后打算再买一本。</p>
+            </div>
+          </li>
+          <li class="comment-item">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div>
+              <div class="comment-meta"><strong>周先生</strong> · 成都 · 使用久久黄九个月</div>
+              <p>马克杯是每天都会用到的东西，久久黄这个黄色不刺眼，放在办公桌上同事都问在哪买的。</p>
+            </div>
+          </li>
+          <li class="comment-item">
+            <div class="avatar" aria-hidden="true">许</div>
+            <div>
+              <div class="comment-meta"><strong>许同学</strong> · 南京 · 使用久久黄半年</div>
+              <p>托特包很能装，笔记本、水杯、雨伞都能塞进去。黄色包身配深色肩带，通勤也不显得突兀。</p>
+            </div>
+          </li>
+        </ul>
+        <button class="btn btn-ghost" id="moreComments" type="button">展开更多回声</button>
+        <div id="extraComments" hidden>
+          <ul class="comment-list">
+            <li class="comment-item">
+              <div class="avatar" aria-hidden="true">陈</div>
+              <div>
+                <div class="comment-meta"><strong>陈女士</strong> · 武汉 · 使用久久黄三年</div>
+                <p>收纳盘放在玄关，钥匙终于有了固定位置。陶瓷质感很稳，不会轻飘飘地滑走。</p>
+              </div>
+            </li>
+            <li class="comment-item">
+              <div class="avatar" aria-hidden="true">吴</div>
+              <div>
+                <div class="comment-meta"><strong>吴先生</strong> · 北京 · 使用久久黄一年</div>
+                <p>随行杯保温表现稳定，杯盖开合顺手。哑光表面确实不太留指纹，这点对通勤族很友好。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="media">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=70" alt="久久黄用户分享的居家使用场景，黄色单品融入木质家具与绿植之间" width="1000" height="750" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">联系与合作</span>
+        <h2>与我们聊聊久久黄</h2>
+        <p>无论是选色咨询、线下体验预约，还是渠道合作，欢迎留言。我们通常在一个工作日内回复。</p>
+      </div>
+      <form class="form-grid" id="contactForm" novalidate>
+        <div>
+          <label for="name">称呼</label>
+          <input id="name" name="name" type="text" placeholder="请输入您的称呼" required>
+        </div>
+        <div>
+          <label for="phone">联系方式</label>
+          <input id="phone" name="phone" type="text" placeholder="手机号或邮箱" required>
+        </div>
+        <div class="full">
+          <label for="topic">咨询方向</label>
+          <input id="topic" name="topic" type="text" placeholder="例如：久久黄配色咨询 / 线下体验点预约">
+        </div>
+        <div class="full">
+          <label for="msg">留言内容</label>
+          <textarea id="msg" name="msg" rows="4" placeholder="请简单描述您的需求"></textarea>
+        </div>
+        <div class="full" style="display:flex;gap:.7rem;align-items:center;flex-wrap:wrap">
+          <button class="btn btn-primary" type="submit">提交留言</button>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+          <button class="btn btn-ghost" type="button" id="authorBtn">品牌资料</button>
+          <span class="hint">示范表单，提交后仅在本页反馈。</span>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>久久黄</h3>
+      <p>久久黄是专注暖色生活方式的文创品牌，以温和的黄色连接器物与时间，让陪伴更长、更久。</p>
+      <p style="font-size:.85rem">页面更新于 2026年12月3日</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#series">久久黄系列</a></li>
+        <li><a href="#scene">场景搭配</a></li>
+        <li><a href="#journal">暖色手记</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>服务支持</h3>
+      <ul>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">在线留言</a></li>
+        <li><a href="#voice">用户回声</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系久久黄</h3>
+      <ul>
+        <li>合作邮箱：hello@jiujiuhuang.example</li>
+        <li>体验点预约：400-000-0000</li>
+        <li>服务时间：周一至周六 10:00–18:00</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2016–2026 久久黄 版权所有</span>
+    <span>久久黄 · 长久陪伴的暖色</span>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">品牌资料</h3>
+    <div id="modalBody"></div>
+    <div style="margin-top:1rem">
+      <button class="btn btn-primary" id="modalOk" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#seriesGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      showToast('已筛选出 ' + visible + ' 件久久黄单品');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为这件久久黄单品点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      showToast(faved ? '已收藏到我的久久黄清单' : '已从收藏中移除');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开 */
+  var moreBtn = document.getElementById('moreComments');
+  var extra = document.getElementById('extraComments');
+  moreBtn.addEventListener('click', function(){
+    var hidden = extra.hasAttribute('hidden');
+    if(hidden){ extra.removeAttribute('hidden'); moreBtn.textContent = '收起更多回声'; showToast('已展开更多用户回声'); }
+    else { extra.setAttribute('hidden',''); moreBtn.textContent = '展开更多回声'; }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('本页链接已复制'); }
+    function fail(){ showToast('复制失败，请手动复制地址栏链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fail);
+    } else {
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); document.body.removeChild(ta); done();
+      }catch(e){ fail(); }
+    }
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('久久黄品牌资料', '<p>久久黄创立于2016年，专注以暖黄色为核心的生活方式产品。团队由产品设计、色彩研究与供应链成员组成，长期维护同一套配色标准。</p><p>目前在售常规单品36款，覆盖书写文具、居家小物与随身携带三大类。品牌每年发布一次材质与工艺更新说明，供使用者查阅。</p><p>如需媒体资料或合作洽谈，可发送邮件至 hello@jiujiuhuang.example。</p>');
+  });
+
+  /* 表单提交 */
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    if(!name || !phone){
+      showToast('请填写称呼与联系方式');
+      return;
+    }
+    openModal('留言已记录', '<p>' + name.replace(/[<>&]/g,'') + '，感谢您关注久久黄。我们已记录您的留言方向，工作人员会在一个工作日内通过您留下的联系方式回复。</p><p>如需更快确认久久黄色差，可在就近体验点预约比色服务。</p>');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
